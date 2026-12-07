@@ -8,7 +8,7 @@ Reproduction schematics and PCB of the Sega CDX Main board
 
 WARNING: 315-5619 Appears to have multiple pinouts, some with pins 56 and 58 set to VCC, and others with them set to GND. If your donor 315-5619 has these pins set to VCC, you MUST lift them and solder a wire connecting both to pin 24. Not doing this creates a roughly 10 ohm short between VCC and GND and could damage the 315-5619
 
-These PCBs are NOT FULLYTESTED! I HAVE ONLY TESTED MEGA DRIVE FUNCTIONALITY AND YOU BUILD THESE AT YOUR OWN RISK. They SHOULD work as they were designed through tracing the original PCB, but bugs may appear and should be disclosed in the issues tab if encountered. Building these requires skills in microsoldering, QFP soldering, hot air rework, and Mega Drive troubleshooting.
+These PCBs are NOT FULLY TESTED! I HAVE ONLY TESTED MEGA DRIVE FUNCTIONALITY AND YOU BUILD THESE AT YOUR OWN RISK. They SHOULD work as they were designed through tracing the original PCB, but bugs may appear and should be disclosed in the issues tab if encountered. Building these requires skills in microsoldering, QFP soldering, hot air rework, and Mega Drive troubleshooting.
 It is highly recommended you start with a set of known working parts from a donor MegaDrive. VA1, VA1.8 and VA3 Model 2 Sega Genesis/MegaDrive can provide all of the necessary custom chips needed for the mega drive portion of this build. Obtaining A CDX or late Funai Sega CD Model 2 is required due to Sega's use of 315-5619.
 
 Support is not officially provided by RGBeter with building or debugging these PCBs.
